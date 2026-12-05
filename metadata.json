@@ -1,0 +1,6 @@
+{
+  "name": "심야 편의점 진상 손님",
+  "description": "심야 편의점 계산대에서 신분증과 영수증의 모순을 찾아 승인·거절을 판정하는 단일 HTML 서류 심사 웹게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
